@@ -1,5 +1,5 @@
 # 本田 CB500SF vs 川崎 Z500（2024 款）
-Honda CB500F and Kawasaki Z500
+Honda CB500 SUPER FOUR and Kawasaki Z500
 
 > 川崎 Ninja 500 是 Z500 的全整流罩兄弟版，同发动机。
 > 2024 款 Z500 为大改款新车。
